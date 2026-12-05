@@ -21,3 +21,24 @@ li {
   padding: 12px;
   border-radius: 6px;
 }
+.label {
+  display: inline-block;
+  padding: 2px 8px;
+  margin-right: 8px;
+  border-radius: 4px;
+  color: #ffffff;
+  font-size: 0.8em;
+  font-weight: bold;
+}
+
+.high {
+  background-color: #e74c3c;
+}
+
+.medium {
+  background-color: #f39c12;
+}
+
+.low {
+  background-color: #27ae60;
+}
